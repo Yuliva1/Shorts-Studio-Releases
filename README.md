@@ -8,7 +8,10 @@ olarak **dikey 9:16 shorts** kliplerine çeviren, tamamen **bilgisayarında
 
 - Konuşmayı yazıya döker (Whisper), heyecanlı/komik anları bulur
 - Yüz/hareket takipli kadraj, kamera-üstte oyun-altta düzen
-- Karaoke altyazı, başlık bandı, filigran
+- **21 altyazı stili**, canlı önizlemeli galeriden: kutulu vurgu, tek dev kelime,
+  renkli, neon parıltı, etiket/bant, retro gölge, kelime kelime belirme… Türkçe
+  harfleri tam destekleyen fontlar uygulamayla gelir
+- Başlık bandı, filigran; altyazıyı önizlemede tutup sürükleyerek konumlandırma
 - **Kurgu masası:** zaman çizelgesi, kesim (jump cut), kadraj anahtar kareleri,
   yakınlaştırma, bip, sessizlikleri tek tıkla kesme, altyazı zamanını sürükleyerek
   kaydırma, TikTok/Shorts/Reels güvenli alan kılavuzu

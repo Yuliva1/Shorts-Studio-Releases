@@ -22,3 +22,9 @@ yt-dlp                       Unlicense — https://github.com/yt-dlp/yt-dlp
 pywebview                    BSD — https://github.com/r0x0r/pywebview
 NVIDIA cuBLAS / cuDNN        NVIDIA lisansı; yalnızca kullanıcı isterse PyPI'den indirilir (Ayarlar > GPU hızlandırma)
 Ollama (isteğe bağlı)        MIT — pakette yok; kullanıcı ayrıca kurar
+
+Altyazı yazı tipleri (fonts\)
+  Montserrat, Poppins, Bebas Neue, Anton, Bangers, Archivo Black
+                             SIL Open Font License 1.1 — https://openfontlicense.org
+  Luckiest Guy               Apache License 2.0
+  Kaynak: https://github.com/google/fonts ve https://github.com/JulietaUla/Montserrat
